@@ -56,7 +56,15 @@ flowchart TD
 
 ![实验室与科研成果](assets/screenshots/05-experiment-lab.png)
 
-### 04 · 面向专业科研场景的资源与能力
+### 04 · 医学影像与 Mask 可视化
+
+面向医学影像科研场景，Agent 可以协助整理影像资料，建立 Case、序列与 Mask 的关联。研究者能够在对话旁直接浏览影像切片、调整窗宽窗位、查看 Mask 叠加效果，并将相关影像引用到后续科研任务中。
+
+![医学影像浏览与 Mask 叠加](assets/screenshots/06-medical-imaging.png)
+
+*实际产品界面：左侧科研对话，中间影像资源与 Case 列表，右侧 CT 切片及 Mask 叠加预览。演示使用合成 CT 模体。*
+
+### 05 · 可复用的专业科研能力
 
 | 产品能力 | 应用场景 |
 | --- | --- |
@@ -65,7 +73,7 @@ flowchart TD
 | Tool 与 Python | 将专业方法转化为实际执行，支持非标准科研任务 |
 | 成果管理 | 预览、下载和引用分析表格、图表、报告与脚本 |
 
-[医学影像界面](assets/screenshots/06-medical-imaging.png) · [科研能力目录](assets/screenshots/07-research-skills.png) · [分析图表预览](assets/screenshots/03-result-preview.png)
+[科研能力目录](assets/screenshots/07-research-skills.png) · [分析图表预览](assets/screenshots/03-result-preview.png)
 
 ## 典型科研案例：肺腺癌预测研究
 
